@@ -15,4 +15,9 @@ After brainstorming idea, more concrete Storyboard flows were made in Figma with
 ![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/042be1b4-44ce-4aa5-b8c5-a4f4603932f6)
 
 # Attendee Storyflow: 
+![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/73ad1aa8-b9dd-4381-8d02-bcfe5a0980b7)
+![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/5f084e0c-25a4-4444-8e43-293af6b1d95c)
+
+# Admin Storyflow:
+
 
