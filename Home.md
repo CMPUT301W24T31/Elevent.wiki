@@ -8,3 +8,9 @@
 | Kevin Wan          | kcwan1    | KevinWan4       |
 | Khaushal Rajendran | khaushal  | khaushal12      |
 | Kidus Dereje Zewde | kidus-der | kidus-der       |
+
+***
+### Project Milestones
+* Part 1 : [team.txt](https://github.com/CMPUT301W24T31/Elevent/blob/main/doc/team.txt)
+* Part 2 : 
+***
