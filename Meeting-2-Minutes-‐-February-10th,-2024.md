@@ -1,6 +1,4 @@
-Attendance
-
-***
+### Attendance
 - [x] Advik Johari
 - [x] Andrew Zhang
 - [x] Kevin Wan
