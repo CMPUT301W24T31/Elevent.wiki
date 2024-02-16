@@ -4,10 +4,10 @@
 |--------------------|-----------|-----------------|
 | Advik Johari       | johari    | Scrudmiester    |
 | Andrew Zhang       | azhang7   | azhang168       |
-| Vagdevi Ponugupati | ponugupa  | devi-p          |
 | Kevin Wan          | kcwan1    | KevinWan4       |
 | Khaushal Rajendran | khaushal  | khaushal12      |
 | Kidus Dereje Zewde | kidus-der | kidus-der       |
+| Vagdevi Ponugupati | ponugupa  | devi-p          |
 
 ***
 ### Project Milestones
@@ -17,6 +17,6 @@
 ### Meetings
 * [Meeting 1 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-1-Minutes-%E2%80%90-February-3rd-2024)
 * [Meeting 2 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-2-Minutes-%E2%80%90-February-10th,-2024)
-
+* [Meeting 3 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-3-Minutes-%E2%80%90-February-12th-2024)
 ***
 
