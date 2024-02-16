@@ -1,5 +1,5 @@
 # UI MOCKSUPS AND STORYBOARDS
-## After brainstorming ideas, more concrete Storyboard flows were made in Figma with respect the the different user entities. 
+## Storyboard flows were made in Figma with respect to the different user entities. 
 ### Figma link to prototype: [Figma Storyflow ](https://www.figma.com/file/3VuKwj7piMaIdqi0N9Pc5M/Elevent?type=design&node-id=0-1&mode=design)
 
 # Organizer Storyflow: 
