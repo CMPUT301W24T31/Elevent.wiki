@@ -15,7 +15,7 @@
 * Part 2 : [CRC Cards](https://github.com/CMPUT301W24T31/Elevent/wiki/CRC-Cards)
 ***
 ### Meetings
-
+* [Meeting 1 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-1-Minutes-%E2%80%90-February-3rd-2024)
 
 ***
 
