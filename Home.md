@@ -16,6 +16,7 @@
 ***
 ### Meetings
 * [Meeting 1 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-1-Minutes-%E2%80%90-February-3rd-2024)
+* [Meeting 2 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-2-Minutes-%E2%80%90-February-10th,-2024)
 
 ***
 
