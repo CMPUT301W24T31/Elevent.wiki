@@ -15,6 +15,7 @@
 * Part 2 :
     * [Product Backlog](https://github.com/orgs/CMPUT301W24T31/projects/1)
     * [CRC Cards](https://github.com/CMPUT301W24T31/Elevent/wiki/CRC-Cards)
+    * [UI Mockups](https://github.com/CMPUT301W24T31/Elevent/wiki/UI-Mockups-and-Storyboard-Sequences.)
     * [Figma Storyboard Link](https://www.figma.com/file/3VuKwj7piMaIdqi0N9Pc5M/Elevent?type=design&node-id=0-1&mode=design&t=AeI4XlpriWWBiDer-0)
 ***
 ### Meetings
