@@ -12,7 +12,10 @@
 ***
 ### Project Milestones
 * Part 1 : [team.txt](https://github.com/CMPUT301W24T31/Elevent/blob/main/doc/team.txt)
-* Part 2 : [CRC Cards](https://github.com/CMPUT301W24T31/Elevent/wiki/CRC-Cards)
+* Part 2 :
+    * [CRC Cards](https://github.com/CMPUT301W24T31/Elevent/wiki/CRC-Cards)
+    * link to storyboard
+    * link to product backlog
 ***
 ### Meetings
 * [Meeting 1 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-1-Minutes-%E2%80%90-February-3rd-2024)
