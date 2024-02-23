@@ -6,7 +6,7 @@
 | Andrew Zhang       | azhang7   | azhang168       |
 | Kevin Wan          | kcwan1    | KevinWan4       |
 | Khaushal Rajendran | khaushal  | khaushal12      |
-| Kidus Dereje Zewde | kidus-der | kidus-der       |
+| Kidus Dereje Zewde | kidusder | kidus-der       |
 | Vagdevi Ponugupati | ponugupa  | devi-p          |
 
 ***
