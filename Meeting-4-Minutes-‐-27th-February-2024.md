@@ -1,5 +1,5 @@
 ### Attendance
-- [ ] Advik Johari
+- [x] Advik Johari
 - [x] Andrew Zhang
 - [ ] Kevin Wan (sick)
 - [x] Khaushal Rajendran
