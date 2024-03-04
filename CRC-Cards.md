@@ -73,8 +73,8 @@
 |Responsibilities   |Collaborators   |
 |---|---|
 |Displays information about the event(Poster,QRCode,Name,Location)   |Event   |
-|Allows user to enable or disable geolocation tracking for an event   |   |
-|Displays a side panel for users to view event specific announcements   |   |
+|Allows Organizer to enable or disable geolocation tracking for an event (essentially enable a map)   |   |
+|Displays the most recent notification as a pop-up   |   |
 
 ### EventDB
 |Responsibilities   |Collaborators   |
