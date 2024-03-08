@@ -2,10 +2,10 @@
 ## Storyboard flows were made in Figma with respect to the different user entities. 
 ### Figma link to prototype: [Figma Storyflow ](https://www.figma.com/file/3VuKwj7piMaIdqi0N9Pc5M/Elevent?type=design&node-id=0-1&mode=design)
 
+(updated flow with sign-up implementation)
+
 # Organizer Storyflow: 
 ![image](https://github.com/CMPUT301W24T31/Elevent/assets/117630345/cbaeaecb-cb19-4d87-886a-dc6badf019a4)
-
-
 ![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/042be1b4-44ce-4aa5-b8c5-a4f4603932f6)
 
 # Attendee Storyflow: 
