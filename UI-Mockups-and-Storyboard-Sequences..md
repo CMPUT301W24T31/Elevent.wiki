@@ -10,7 +10,7 @@
 
 # Attendee Storyflow: 
 ![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/73ad1aa8-b9dd-4381-8d02-bcfe5a0980b7)
-![image](https://github.com/CMPUT301W24T31/Elevent/assets/92901834/5f084e0c-25a4-4444-8e43-293af6b1d95c)
+![image](https://github.com/CMPUT301W24T31/Elevent/assets/117630345/975f74a5-db70-4ca1-b578-565d3a9b41a0)
 
 # Admin Storyflow:
 
