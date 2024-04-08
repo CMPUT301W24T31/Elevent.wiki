@@ -22,6 +22,8 @@
     * [UML Class Diagram](https://github.com/CMPUT301W24T31/Elevent/wiki/UML-Class-Diagram)
 * Part 4 :
     * [LucidChart UML](https://lucid.app/lucidchart/d4a3df32-7fea-459c-baf9-006d97ab9fa9/edit?invitationId=inv_cf843f4c-1e81-4778-9aec-6877e6a5838f&page=0_0#)
+    * [Final UML Class Diagram](https://github.com/CMPUT301W24T31/Elevent/files/14911065/Elevent_UML_Final.pdf)
+
 ***
 ### Meetings
 * [Meeting 1 Minutes](https://github.com/CMPUT301W24T31/Elevent/wiki/Meeting-1-Minutes-%E2%80%90-February-3rd-2024)
